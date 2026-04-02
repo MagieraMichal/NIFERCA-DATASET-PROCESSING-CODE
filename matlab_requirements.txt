@@ -1,0 +1,4 @@
+MATLAB, version 24.2
+Signal Processing Toolbox, version 24.2
+Wavelet Toolbox, version 24.2
+Statistics and Machine Learning Toolbox, version 24.2
